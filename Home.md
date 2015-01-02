@@ -3,5 +3,4 @@
 Things go here.
 
 ## Index
-* Project road map
-* To do list
+* (To do list)[https://github.com/ATF-TF2/srcds-rcon-app/wiki/To-Do-List]
